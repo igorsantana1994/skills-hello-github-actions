@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout código
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
       - name: exercicio-1
         run: |
           echo "Primeiro exercicio: Pipeline executada com sucesso no push!"
